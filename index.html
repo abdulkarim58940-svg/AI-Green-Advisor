@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Green Advisor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🌍 AI Green Advisor</h1>
+
+    <p>Select your source:</p>
+
+    <select id="source">
+        <option>Electricity</option>
+        <option>Bike</option>
+        <option>Car</option>
+        <option>Bus</option>
+    </select>
+
+    <br><br>
+
+    <p>Enter your monthly usage (kWh/km):</p>
+
+    <input type="number" id="units" placeholder="Enter value">
+
+    <button onclick="calculateCarbon()">Calculate</button>
+
+    <h2 id="result"></h2>
+
+    <h3>💡 Suggestions</h3>
+    <h3>🤖 AI Recommendation</h3>
+
+    <p id="advice">
+    Enter your usage and click Calculate.
+    </p>
+
+    <ul>
+        <li>🌱 Plant more trees</li>
+        <li>🚲 Use public transport</li>
+        <li>💡 Use LED bulbs</li>
+        <li>☀️ Switch to solar energy</li>
+    </ul>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
